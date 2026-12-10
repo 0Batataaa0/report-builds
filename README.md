@@ -39,10 +39,10 @@ Darner
 
 All scores are strictly anchored to real OCAT frametime logs and in-game visual checks on the hardware above (scores are never inflated by changelog claims alone).
 
-- **Base Score (`0–100`)** — represents achieving a **locked 30 FPS at 1440p (Xbox Series X profile, RT ON) with DLSS Performance** and Series X-equivalent texture/LOD fidelity:
-  - **GPU/CPU Performance (`0–35`):** Average/median FPS, `p95`/`p99`, `1% Low`, `GPU RenderComplete` time, and percentage of frames >100 ms toward a locked 30 FPS target.
+- **Base Score (`0–100`)** — represents achieving a **locked 30 FPS at 1440p (Xbox Series X profile, RT ON) with DLSS Quality** and Series X-equivalent texture/LOD fidelity:
+  - **GPU/CPU Performance (`0–35`):** Average/median FPS, `p95`/`p99`, `1% Low`, `GPU RenderComplete` time, and percentage of frames >100 ms toward a locked 30 FPS (DLSS Quality) target.
   - **Memory Management (`0–25`):** 8 GB VRAM and 32 GB RAM residency without multi-second stalls, FPS collapse, or texture thrashing.
   - **Stability & Shaders (`0–20`):** Crash-free sessions, shader cache rebuild impact, and compilation behavior on a 6-core CPU (Ryzen 5 3600).
   - **Visuals & LOD Fidelity (`0–20`):** Image accuracy compared to Xbox Series X at 1440p. `20/20` is reserved for zero visual artifacts (no texture/shadow flickering) and no degraded medium/far draw distance on NVIDIA.
-- **Bonus Tier 1 (`101–110`, `+10 pts`):** Reaching a **locked 30 FPS at 1440p Series X (RT ON) with DLSS Quality** (no Frame Generation).
-- **Bonus Tier 2 (`111–120`, `+10 pts`):** Reaching a **locked 60 FPS at 1440p Series X (RT ON) with DLSS Quality**.
+- **Bonus Tier 1 (`101–110`, `+10 pts`):** Reaching a **locked 60 FPS at 1440p Series X (RT ON) with DLSS Performance** (no Frame Generation).
+- **Bonus Tier 2 (`111–120`, `+10 pts`):** Reaching a **locked 60 FPS at 1440p Series X (RT ON) with DLSS Quality** (no Frame Generation).
