@@ -1,11 +1,11 @@
 | Metric | Clancy 1.6.1 | Clancy 1.6.2 | Clancy 1.6.3 | Clancy 1.6.5 | Clancy 1.7.0 | Clancy 1.7.1 | Clancy 1.7.2 | 1.7.2 vs 1.7.1 |
 |:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Average FPS | 11.67 FPS (85.7 ms) | 13.62 FPS (73.4 ms) | 14.47 FPS (69.1 ms) | 15.03 FPS (66.5 ms) | 14.10 FPS (70.9 ms) | **15.31 FPS (65.3 ms)** | 13.25 FPS (75.5 ms) | -13.4% |
-| Median FPS | 12.41 FPS (80.6 ms) | 13.72 FPS (72.9 ms) | 15.63 FPS (64.0 ms) | 16.09 FPS (62.1 ms) | 15.06 FPS (66.4 ms) | **16.25 FPS (61.6 ms)** | 14.07 FPS (71.0 ms) | -13.4% |
-| 1% Low / p99 | 4.17 FPS (183.0 ms) | 5.22 FPS (153.6 ms) | 4.19 FPS (175.1 ms) | 3.65 FPS (166.3 ms) | 3.22 FPS (162.2 ms) | **4.88 FPS (148.7 ms)** | 3.72 FPS (165.5 ms) | -23.8% / +11.3% ms |
-| 0.1% Low / worst spike | 2.53 FPS (506.5 ms) | 3.26 FPS (314.3 ms) | 2.66 FPS (518.6 ms) | 1.14 FPS (1617.0 ms) | 0.81 FPS (2568.1 ms) | **2.78 FPS (591.7 ms)** | 1.34 FPS (1811.6 ms) | -51.7% |
-| GPU Time (RenderComplete) | 81.5 ms | 66.2 ms | 50.2 ms | 49.9 ms | 39.5 ms | **37.1 ms** | 40.1 ms | +8.0% (-50.8% vs 1.6.1) |
-| Frames > 100 ms (<10 FPS) | 20.2% (651) | 7.3% (178) | 6.8% (298) | 5.7% (257) | 6.7% (285) | **4.0% (185)** | 8.3% (332) | +4.3 pp (~2.4x fewer vs 1.6.1) |
+| Average FPS | 11.67 FPS (85.7 ms) | 13.62 FPS (73.4 ms) | 14.47 FPS (69.1 ms) | 15.03 FPS (66.5 ms) | 14.10 FPS (70.9 ms) | **15.31 FPS (65.3 ms)** | 15.09 FPS (66.3 ms) | -1.4% |
+| Median FPS | 12.41 FPS (80.6 ms) | 13.72 FPS (72.9 ms) | 15.63 FPS (64.0 ms) | 16.09 FPS (62.1 ms) | 15.06 FPS (66.4 ms) | **16.25 FPS (61.6 ms)** | 15.78 FPS (63.4 ms) | -2.9% |
+| 1% Low / p99 | 4.17 FPS (183.0 ms) | 5.22 FPS (153.6 ms) | 4.19 FPS (175.1 ms) | 3.65 FPS (166.3 ms) | 3.22 FPS (162.2 ms) | 4.88 FPS (148.7 ms) | **5.22 FPS (144.9 ms)** | **+7.1% / -2.5% ms** |
+| 0.1% Low / worst spike | 2.53 FPS (506.5 ms) | 3.26 FPS (314.3 ms) | 2.66 FPS (518.6 ms) | 1.14 FPS (1617.0 ms) | 0.81 FPS (2568.1 ms) | 2.78 FPS (591.7 ms) | **3.30 FPS (403.9 ms)** | **+18.6% / -31.7% ms** |
+| GPU Time (RenderComplete) | 81.5 ms | 66.2 ms | 50.2 ms | 49.9 ms | 39.5 ms | **37.1 ms** | 43.5 ms | +17.2% (-46.6% vs 1.6.1) |
+| Frames > 100 ms (<10 FPS) | 20.2% (651) | 7.3% (178) | 6.8% (298) | 5.7% (257) | 6.7% (285) | **4.0% (185)** | 5.2% (229) | +1.1 pp (~3.9x fewer vs 1.6.1) |
 
 1.6.1 - 1.6.3: Flicker in textures and shadows: shadows alternate between rendered and not rendered, and textures alternate between normal and low quality. The artifact appears only during camera movement and is absent when the view is stationary.
 
@@ -20,4 +20,4 @@
 - 1.6.5: [OCAT-clancy.exe-2026-12-10T082939.csv](https://github.com/user-attachments/files/36160443/OCAT-clancy.exe-2026-12-10T082939.csv)
 - 1.7.0: [OCAT-clancy.exe-2026-12-10T113828.csv](https://github.com/user-attachments/files/36169176/OCAT-clancy.exe-2026-12-10T113828.csv)
 - 1.7.1: [OCAT-clancy.exe-2026-12-10T125746.csv](https://github.com/user-attachments/files/36173497/OCAT-clancy.exe-2026-12-10T125746.csv)
-- 1.7.2: [OCAT-clancy.exe-2026-12-10T163539.csv](https://github.com/user-attachments/files/36182062/OCAT-clancy.exe-2026-12-10T163539.csv) 
+- 1.7.2:[OCAT-clancy.exe-2026-12-10T165347.csv](https://github.com/user-attachments/files/36182641/OCAT-clancy.exe-2026-12-10T165347.csv)
