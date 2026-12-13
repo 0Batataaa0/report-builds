@@ -32,7 +32,7 @@ Darner
 | Port & Build | Date | Avg FPS | Med FPS | Peak (1s) | 1% Low (p99) | 0.1% Low (Worst) | >100 ms | GPU RenderComplete | Notes |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | **VODKA `0.7.0`** | 2026-12-13 | **20.10** | **20.64** | **28.41** | **8.49 (87.3 ms)** | **4.63 (351.4 ms)** | **0.5% (33)** | **34.1 ms** | Raw FPS record; `0` >500 ms; major visual fidelity trade-offs |
-| **Clancy `1.8.3`** | 2026-12-13 | 15.64 | 16.49 | 26.91 | 5.11 (124.3 ms) | 1.95 (596.9 ms) | 3.4% (162) | 45.2 ms | Pipeline Wait Off; best overall balance & visual fidelity |
+| **Clancy `1.8.3`** | 2026-12-13 | 15.64 | 16.49 | 26.91 | 5.11 (124.3 ms) | 1.95 (596.9 ms) | 3.4% (162) | 45.2 ms | Best overall balance & visual fidelity |
 | **LarpCity `v1.3.1`** | 2026-12-11 | 15.31 | 16.49 | 26.32 | 4.03 (168.3 ms) | 1.94 (614.3 ms) | 5.7% (262) | 39.1 ms | Texture/shadow flicker still present |
 | **Darner `v2026.12.10.03`** | 2026-12-10 | 14.35 | 15.85 | 23.11 | 3.75 (194.8 ms) | 2.25 (571.7 ms) | 7.4% (318) | 43.0 ms | Flicker present; `.13.01` untested |
 
