@@ -13,11 +13,6 @@
 | OS | Windows 11 26H2  |
 
 
-Traking: 
-Clancy-larp
-LarpCity
-Darner
-
 ## Top 4 Scoreboard (0–120 | 1440p Series X RT ON, DLSS Quality)
 
 | Rank | Port | Latest Release | OCAT Anchor | Perf (35) | Mem 8GB (25) | Stab/Shaders (20) | Visual (20) | 60 FPS Bonus (20) | Total |
