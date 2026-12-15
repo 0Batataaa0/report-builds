@@ -18,23 +18,24 @@ Clancy-larp
 LarpCity
 Darner
 
-## Current Scoreboard (0–120)
+## Top 4 Scoreboard (0–120 | 1440p Series X RT ON, DLSS Quality)
 
-| Rank | Port | Latest Verified Build | Score (0–120) | Breakdown (Perf / Mem / Stab / Vis + Bonus) | Status |
-| :---: | :--- | :--- | :---: | :--- | :--- |
-| **#1** | `ka1qux/clancy-larp` | **v1.8.3** | **75 / 120** | 20/35 · 19/25 · 19/20 · 17/20 + 0/20 | OCAT confirmed (`2026-12-13`) |
-| **#2** | `skuza-oss/vodka` | **v0.7.0** | **70 / 120** | 25/35 · 18/25 · 19/20 · 8/20 + 0/20 | OCAT confirmed (`2026-12-13`) |
-| **#3** | `gamingwithhomie69/larpcity` | **v1.3.1** | **67 / 120** | 19/35 · 17/25 · 16/20 · 15/20 + 0/20 | OCAT confirmed (`2026-12-11`) |
-| **#4** | `TrustNo1/Darner` | **v2026.12.13.01** | **53 / 120** | 14/35 · 10/25 · 15/20 · 14/20 + 0/20 | OCAT confirmed (`2026-12-13`, Min-5 VRAM collapse) |
+| Rank | Port | Latest Release | OCAT Anchor | Perf (35) | Mem 8GB (25) | Stab/Shaders (20) | Visual (20) | 60 FPS Bonus (20) | Total |
+| :-: | :--- | :--- | :--- | :-: | :-: | :-: | :-: | :-: | :-: |
+| 1 | **ka1qux/clancy-larp** | `v1.9.1` | `v1.9.1` | 18 | 19 | 19 | 17 | 0 | **73 / 120** |
+| 2 | **skuza-oss/vodka** | `v0.7.5` | `v0.7.0` | 25 | 18 | 19 | 8 | 0 | **70 / 120** |
+| 3 | **gamingwithhomie69/larpcity** | `v1.3.1-rc.3` | `v1.3.1` | 19 | 17 | 16 | 15 | 0 | **67 / 120** |
+| 4 | **TrustNo1/Darner** | `v2026.12.14.08` | `v2026.12.13.01` | 14 | 10 | 15 | 15 | 0 | **54 / 120** |
 
-## Key OCAT Anchors (2560x1440, Xbox Series X RT ON, DLSS Quality)
+## Key OCAT Anchors (5-Min Captures, 2560x1440, Series X RT ON, DLSS Quality)
 
-| Port & Build | Date | Avg FPS | Med FPS | Peak (1s) | 1% Low (p99) | 0.1% Low (Worst) | >100 ms | GPU RenderComplete | Notes |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **VODKA `0.7.0`** | 2026-12-13 | **20.10** | **20.64** | **28.41** | **8.49 (87.3 ms)** | **4.63 (351.4 ms)** | **0.5% (33)** | **34.1 ms** | Raw FPS record; `0` >500 ms; major visual fidelity trade-offs |
-| **Clancy `1.8.3`** | 2026-12-13 | 15.64 | 16.49 | 26.91 | 5.11 (124.3 ms) | 1.95 (596.9 ms) | 3.4% (162) | 45.2 ms | Best overall balance & visual fidelity |
-| **LarpCity `v1.3.1`** | 2026-12-11 | 15.31 | 16.49 | 26.32 | 4.03 (168.3 ms) | 1.94 (614.3 ms) | 5.7% (262) | 39.1 ms | Texture/shadow flicker still present |
-| **Darner `v2026.12.13.01`** | 2026-12-13 | 11.55 | 15.04 | 22.57 | 1.17 (672.5 ms) | 0.57 (2244.9 ms) | 7.4% (257) | 61.0 ms | Min-5 8 GB VRAM collapse (`1.55 FPS`, `631.5 ms` GPU) |
+| Port | Build | Avg FPS | Median FPS | 1% Low (p99 FT) | 0.1% Low | >100 ms | GPU RenderComplete | Notes |
+| :--- | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :--- |
+| **VODKA** | `v0.7.0` | **20.10** | 20.64 | **8.49** (87.3 ms) | 4.63 | **0.5%** (33) | 34.1 ms | Fastest, severe visual trade-offs (blur, low-res shadows, road streaming lag) |
+| **LarpCity** | `v1.3.1` | 15.31 | 16.49 | 4.03 (168.3 ms) | 1.94 | 5.7% (262) | 39.1 ms | Texture/shadow flicker remains |
+| **Clancy** | `v1.9.1` | 14.27 | 14.60 | 3.75 (126.7 ms) | 1.28 | 2.4% (101) | 56.7 ms | DLSS 310.9.16; no VRAM collapse, fewer >100 ms spikes vs 1.8.3, some low-res interior textures |
+| **Darner** | `v2026.12.13.01` | 11.55 | 15.04 | 1.17 (672.5 ms) | 0.57 | 7.4% (257) | 61.0 ms | Flicker fixed, collapses to <2 FPS in Min 5 on 8 GB VRAM |
+
 
 ### How the 0–120 Scoring System Works
 
