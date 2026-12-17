@@ -29,8 +29,8 @@
 
 | Port / Build | Avg FPS | Median FPS | 1% Low (`p99`) | 0.1% Low (`p99.9`) | `>100 ms` | `>200 / >500 ms` | GPU RenderComplete | Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **VODKA `v0.7.7`** *(DDR4 3000)* | **23.66** | **24.60** | **11.38** (`76.38 ms`) | **8.47** (`101.44 ms`) | **8 (`0.11%`)** | **0 / 0** | **18.46 ms** | Major visual upgrade (now close to Clancy); zero VRAM decay (`max 125.55 ms`). |
-| **Clancy `v1.9.1`** *(DLSS 310.9.16)* | 14.27 | 14.60 | 3.75 (`126.7 ms`) | 1.28 (`601.6 ms`) | 101 (`2.4%`) | 18 / 6 | 56.7 ms | No 8 GB VRAM collapse; minor low-res textures remain (rugs/sofa). |
+| **VODKA `v0.7.7`**  | **23.66** | **24.60** | **11.38** (`76.38 ms`) | **8.47** (`101.44 ms`) | **8 (`0.11%`)** | **0 / 0** | **18.46 ms** | Major visual upgrade (now close to Clancy); zero VRAM decay (`max 125.55 ms`). |
+| **Clancy `v1.9.1`**  | 14.27 | 14.60 | 3.75 (`126.7 ms`) | 1.28 (`601.6 ms`) | 101 (`2.4%`) | 18 / 6 | 56.7 ms | No 8 GB VRAM collapse; minor low-res textures remain (rugs/sofa). |
 | **LarpCity `v1.3.1`** | 15.31 | 16.49 | 4.03 (`168.3 ms`) | 1.94 (`614.3 ms`) | 262 (`5.7%`) | 24 / — | 39.1 ms | Texture/shadow flicker remains. |
 | **Darner `v2026.12.13.01`** | 11.55 | 15.04 | 1.17 (`672.5 ms`) | 0.57 (`2244.9 ms`) | 257 (`7.4%`) | 111 / 84 | 61.0 ms | Flicker fixed, but 8 GB VRAM saturation collapses Min 5 to `<2 FPS`. |
 
