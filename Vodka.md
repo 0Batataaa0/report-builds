@@ -6,30 +6,17 @@
 
 ---
 
-## Version History (`0.7.0`)
 
 *Single best 5-minute run per version. All runs captured at `2560x1440`, Series X RT ON, DLSS Quality.*
 
-| Version | Date | Frames | Avg FPS (ms) | Med FPS | 1% Low (p99) | 0.1% Low (Worst) | GPU RenderComplete | >100 ms | >200 ms | >500 ms | OCAT Log |
-| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **0.7.0** | 2026-12-13 | 6,031 | **20.10 (49.8)** | **20.64** | **8.49 (87.3 ms)** | **4.63 (351.4 ms)** | **34.1 ms** | **0.5% (33)** | **4** | **0** | [OCAT-vodka.exe-2026-12-13T150053.csv](LINK_CSV_VODKA_0_7_0) |
+| Build | Avg FPS | Median FPS | 1% Low (`p99`) | 0.1% Low (`p99.9`) | `>100 ms` | `>200 ms` | `>500 ms` | Max FT | GPU RenderComplete |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **`v0.7.7`** *(DDR4 3000)* | **23.66** | **24.60** | **11.38** (`76.38 ms`) | **8.47** (`101.44 ms`) | **8 (`0.11%`)** | **0** | **0** | **125.55 ms** | **18.46 ms** (med `17.82 ms`) |
+| `v0.7.0` *(DDR4 2667)* | 20.10 | 20.64 | 8.49 (`87.3 ms`) | 4.63 (`351.4 ms`) | 33 (`0.5%`) | 4 | 0 | >200 ms | 34.1 ms |
 
 ---
 
-## Known Visual, Streaming & Gameplay Issues (RTX 3060 Ti 8 GB)
 
-Observed in gameplay on `0.7.0` at `1440p` Series X profile (RT ON):
-
-- **Severe near-field texture blur:** Textures turn blurry just a few meters away from the camera, degrading well before medium draw distance.
-- **High-speed driving stutters:** Noticeable hitches when driving at high speed across the map.
-- **Delayed road texture streaming:** Slow road surface texture loading / pop-in while driving fast.
-- **Low-resolution shadows:** Shadows render noticeably lower resolution than Xbox Series X fidelity.
-- **Lower-resolution initial save-loading screens:** Even the initial save-loading screens appear to render at a lower resolution compared to other builds/ports.
-- **Green outlines / missing shadow rendering:** Some objects—such as trees and the water-to-ground shoreline—display a green outline/fringe, as if shadows are not rendering properly.
-- **Heavy aliasing on power lines and fences:** Overhead utility wires and fences show severe aliasing/shimmering, noticeably worse than any other build tested so far.
-
----
-
-## Test Notes
-
-- **`0.7.0` (`2026-12-13`):** Fastest raw performance and cleanest frametime curve tested so far (**20.10 FPS avg**, **8.49 FPS 1% low**, **0.5% >100 ms**, **0 spikes >500 ms**, worst spike **351.4 ms**, sustained 1s peak **28.41 FPS**). GPU time stayed flat across all 5 minutes (`30.8–36.5 ms`), finishing Minute 5 at **21.26 FPS** with zero frames >100 ms. However, visual fidelity is significantly below Series X parity (aggressive near-range texture blur, low-res shadows, severe aliasing on wires/fences, green outlines on trees/water edges), which heavily caps its 0–120 score.
+- **Sustained 1s Peak FPS:** `30.40 FPS` (31 frames at sec 290; max sliding 1s window: `31 FPS`).
+- **Minute-by-Minute Stability:** Min 1 `21.79 FPS` (`RC 19.0 ms`) → Min 2 `24.36 FPS` (`RC 19.9 ms`) → Min 3 `21.96 FPS` (`RC 18.9 ms`) → Min 4 `23.07 FPS` (`RC 20.7 ms`) → Min 5 `27.13 FPS` (`RC 14.5 ms`). Zero 8 GB VRAM degradation across the full 5-minute run.
+- **Visuals:** Significant visual improvement over `v0.7.0` — image quality is now comparable to Clancy while maintaining much higher framerate and frametime consistency.
